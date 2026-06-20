@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f4ed" />
+  <title>소비 순간</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+    <main id="main" class="main" aria-live="polite"></main>
+    <nav class="tabs" aria-label="주요 메뉴">
+      <button data-tab="home" class="tab active"><b>⌂</b><span>홈</span></button>
+      <button data-tab="history" class="tab"><b>☷</b><span>내역</span></button>
+      <button data-tab="calendar" class="tab"><b>□</b><span>달력</span></button>
+      <button data-tab="moments" class="tab"><b>✦</b><span>이달의 순간</span></button>
+    </nav>
+  </div>
+  <div id="modal"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input id="restoreFile" type="file" accept="application/json,.json" hidden />
+  <script src="js/main.js"></script>
+</body>
+</html>
